@@ -17,3 +17,36 @@ public class ExtractNumbersFromStringAndAdd {
         System.out.println("Sum = " + sum);
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+public class ExtractNumbersAndStrings {
+    public static void main(String[] args) {
+
+        String str = "abc123xyz4";
+        String numbers = "";
+        String letters = "";
+
+        for (int i = 0; i < str.length(); i++) {
+            char ch = str.charAt(i);
+
+            if (ch >= '0' && ch <= '9') {
+                numbers += ch;
+            } 
+            else if ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z')) {
+                letters += ch;
+            }
+        }
+
+        System.out.println("Extracted Numbers: " + numbers);
+        System.out.println("Extracted String: " + letters);
+    }
+}
